@@ -1,0 +1,6 @@
+{
+  "name": "Cashy",
+  "description": "A modern, dark-themed savings tracker and personal finance Android app with goals, budgets, round-up challenges, impulse buy delay, shared savings circles, and an AI Smart Saver Coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
